@@ -1,7 +1,7 @@
 {% set name = "oslo.utils" %}
-{% set version = "10.3.0" %}
+{% set version = "10.4.0" %}
 {% set bundle = "tar.gz" %}
-{% set hash = "25f4d339b42c497eae08dc0a5b8727c22cba39f2a62fbf84923d24efcc0ce738" %}
+{% set hash = "ef1a10dcb700eb009c507895961602196e1648c537d792b00eca477ec0479b46" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.{{ bundle }}
-  url: https://files.pythonhosted.org/packages/35/25/74f0b7f1d28d96953b3c9e39026f94e9bac59dcb3a0322675de2b29c2acb/oslo_utils-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/58/9e/0a8d2723f91efccb2cd8dc17a047ad6c9829c22d2c1f5b6e983e0be1a898/oslo_utils-{{ version }}.tar.gz
   sha256: {{ hash }}
 
 build:
